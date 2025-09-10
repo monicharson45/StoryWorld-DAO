@@ -13,6 +13,10 @@ epoch = 3.1
 path = 'contracts/reputation-tracker.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.achievement-system]
+path = 'contracts/achievement-system.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
