@@ -1,0 +1,40 @@
+[project]
+name = 'StoryWorld-DAO'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.StoryWorld-DAO]
+path = 'contracts/StoryWorld-DAO.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.reputation-tracker]
+path = 'contracts/reputation-tracker.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.achievement-system]
+path = 'contracts/achievement-system.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.contribution-rewards]
+path = 'contracts/contribution-rewards.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.proposal-endorsements]
+path = 'contracts/proposal-endorsements.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
